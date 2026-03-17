@@ -1,0 +1,31 @@
+{
+  "name": "nuxtjs-template",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint . --ext .js,.vue,.ts --max-warnings 0",
+    "lint:fix": "eslint . --ext .js,.vue,.ts --fix"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "nuxt": "^4.4.2",
+    "tailwindcss": "^4.2.1",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.3"
+  },
+  "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610",
+  "devDependencies": {
+    "@nuxt/eslint-config": "^1.15.2",
+    "@typescript-eslint/eslint-plugin": "^8.57.1",
+    "@typescript-eslint/parser": "^8.57.1",
+    "eslint": "^10.0.3",
+    "eslint-plugin-vue": "^10.8.0",
+    "typescript": "^5.9.3",
+    "vue-eslint-parser": "^10.4.0"
+  }
+}
